@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="dinoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" ry="90" fill="url(#bgGrad)"/>
+
+  <!-- Sparkle dots -->
+  <circle cx="72" cy="78" r="9" fill="white" opacity="0.45"/>
+  <circle cx="448" cy="92" r="6" fill="white" opacity="0.35"/>
+  <circle cx="58" cy="205" r="5" fill="white" opacity="0.3"/>
+  <circle cx="460" cy="188" r="10" fill="white" opacity="0.3"/>
+  <circle cx="95" cy="430" r="7" fill="white" opacity="0.25"/>
+  <circle cx="425" cy="415" r="5" fill="white" opacity="0.25"/>
+  <circle cx="420" cy="310" r="4" fill="white" opacity="0.2"/>
+  <circle cx="82" cy="340" r="4" fill="white" opacity="0.2"/>
+
+  <!-- ── BOOK ── -->
+  <!-- Left page (warm cream) -->
+  <rect x="98" y="348" width="152" height="118" rx="10" fill="#fef9c3"/>
+  <!-- Right page (white) -->
+  <rect x="262" y="348" width="152" height="118" rx="10" fill="#ffffff"/>
+  <!-- Spine -->
+  <rect x="245" y="342" width="22" height="128" rx="7" fill="#f59e0b"/>
+  <!-- Text lines left page -->
+  <line x1="118" y1="378" x2="236" y2="378" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+  <line x1="118" y1="398" x2="236" y2="398" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+  <line x1="118" y1="418" x2="204" y2="418" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+  <!-- Text lines right page -->
+  <line x1="276" y1="378" x2="394" y2="378" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+  <line x1="276" y1="398" x2="394" y2="398" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+  <line x1="276" y1="418" x2="362" y2="418" stroke="#d1d5db" stroke-width="6" stroke-linecap="round"/>
+  <!-- Page shadow at base -->
+  <path d="M98 452 Q174 472 245 468 Q318 472 414 452 L414 466 Q328 492 256 488 Q184 492 98 466 Z" fill="#e5e7eb" opacity="0.5"/>
+
+  <!-- ── DINO ── -->
+  <!-- Tail -->
+  <path d="M362 295 Q418 320 444 278 Q454 248 416 260 Q394 268 364 285" fill="url(#dinoGrad)"/>
+
+  <!-- Body -->
+  <ellipse cx="256" cy="356" rx="118" ry="78" fill="url(#dinoGrad)"/>
+
+  <!-- Left arm -->
+  <path d="M155 355 Q128 372 122 402" stroke="#4ade80" stroke-width="36" fill="none" stroke-linecap="round"/>
+  <!-- Left hand fingers -->
+  <circle cx="116" cy="408" r="12" fill="#4ade80"/>
+  <circle cx="130" cy="415" r="11" fill="#4ade80"/>
+  <circle cx="145" cy="414" r="11" fill="#4ade80"/>
+
+  <!-- Right arm -->
+  <path d="M357 355 Q384 372 390 402" stroke="#4ade80" stroke-width="36" fill="none" stroke-linecap="round"/>
+  <!-- Right hand fingers -->
+  <circle cx="396" cy="408" r="12" fill="#4ade80"/>
+  <circle cx="382" cy="415" r="11" fill="#4ade80"/>
+  <circle cx="367" cy="414" r="11" fill="#4ade80"/>
+
+  <!-- Neck -->
+  <rect x="222" y="260" width="68" height="88" rx="28" fill="url(#dinoGrad)"/>
+
+  <!-- Head -->
+  <ellipse cx="256" cy="228" rx="112" ry="100" fill="url(#dinoGrad)"/>
+
+  <!-- Face belly -->
+  <ellipse cx="256" cy="250" rx="70" ry="58" fill="#86efac"/>
+
+  <!-- Head spikes -->
+  <polygon points="182,176 193,132 205,176" fill="#16a34a"/>
+  <polygon points="207,162 220,115 234,162" fill="#15803d"/>
+  <polygon points="235,154 250,106 266,154" fill="#16a34a"/>
+  <polygon points="263,158 278,112 292,158" fill="#15803d"/>
+  <polygon points="290,166 303,128 316,166" fill="#16a34a"/>
+  <polygon points="312,176 323,145 334,176" fill="#15803d"/>
+
+  <!-- Eyes white -->
+  <circle cx="210" cy="214" r="32" fill="white"/>
+  <circle cx="302" cy="214" r="32" fill="white"/>
+  <!-- Pupils -->
+  <circle cx="217" cy="220" r="18" fill="#1e1b4b"/>
+  <circle cx="309" cy="220" r="18" fill="#1e1b4b"/>
+  <!-- Eye shine -->
+  <circle cx="224" cy="212" r="7" fill="white"/>
+  <circle cx="316" cy="212" r="7" fill="white"/>
+
+  <!-- Eyebrows -->
+  <path d="M184 198 Q210 188 232 198" stroke="#15803d" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M272 198 Q292 188 320 198" stroke="#15803d" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- Nostrils -->
+  <ellipse cx="243" cy="250" rx="7" ry="5" fill="#15803d"/>
+  <ellipse cx="269" cy="250" rx="7" ry="5" fill="#15803d"/>
+
+  <!-- Mouth / smile -->
+  <path d="M210 272 Q256 305 302 272" fill="#15803d"/>
+  <path d="M210 272 Q256 294 302 272 L296 280 Q256 302 216 280 Z" fill="white"/>
+  <!-- Tooth dividers -->
+  <line x1="232" y1="272" x2="230" y2="283" stroke="#15803d" stroke-width="2.5"/>
+  <line x1="248" y1="275" x2="247" y2="287" stroke="#15803d" stroke-width="2.5"/>
+  <line x1="264" y1="276" x2="264" y2="288" stroke="#15803d" stroke-width="2.5"/>
+  <line x1="280" y1="274" x2="280" y2="284" stroke="#15803d" stroke-width="2.5"/>
+
+  <!-- Cheek blush -->
+  <circle cx="180" cy="250" r="22" fill="#fca5a5" opacity="0.45"/>
+  <circle cx="332" cy="250" r="22" fill="#fca5a5" opacity="0.45"/>
+</svg>
